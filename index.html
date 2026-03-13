@@ -7,7 +7,7 @@
   <meta name="description" content="Portfolio of Assna V S — Data Analytics, Data Science & Business Intelligence specialist.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -15,7 +15,7 @@
   <!-- ===== Navigation ===== -->
   <nav class="navbar">
     <div class="container">
-      <a href="#home" class="nav-logo">Assna.</a>
+      <a href="#home" class="nav-logo">Assna.<span class="logo-initials">VS</span></a>
       <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -32,40 +32,32 @@
     </div>
   </nav>
 
-  <!-- ===== Hero (Coloring Book Style) ===== -->
+  <!-- ===== Hero (Coloring Book) ===== -->
   <section class="hero" id="home">
-    <!-- SVG Doodle Background -->
+    <!-- Notebook paper background -->
+    <div class="hero-notebook-bg">
+      <div class="notebook-holes">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <!-- Floating doodle SVGs -->
     <svg class="hero-doodles" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
-      <!-- Scattered stars -->
-      <g class="doodle-stars" stroke="var(--color-primary)" stroke-width="1.5" fill="none" opacity="0.18">
+      <g class="doodle-stars" stroke="var(--sketch-pencil)" stroke-width="1.2" fill="none" opacity="0.15">
         <path d="M120,80 l5,-15 5,15 -13,-9 h16z" class="doodle-float-1"/>
         <path d="M1300,120 l4,-12 4,12 -10,-7 h12z" class="doodle-float-2"/>
         <path d="M200,700 l3,-10 3,10 -8,-6 h10z" class="doodle-float-3"/>
         <path d="M1100,650 l5,-15 5,15 -13,-9 h16z" class="doodle-float-1"/>
         <path d="M800,100 l3,-10 3,10 -8,-6 h10z" class="doodle-float-2"/>
-        <path d="M50,400 l4,-12 4,12 -10,-7 h12z" class="doodle-float-3"/>
       </g>
-      <!-- Squiggly lines -->
-      <g stroke="var(--color-secondary)" stroke-width="1.8" fill="none" opacity="0.12" stroke-linecap="round">
+      <g stroke="var(--sketch-pencil-light)" stroke-width="1.5" fill="none" opacity="0.1" stroke-linecap="round">
         <path d="M1250,200 Q1270,180 1290,200 Q1310,220 1330,200 Q1350,180 1370,200" class="doodle-float-2"/>
         <path d="M80,600 Q100,580 120,600 Q140,620 160,600" class="doodle-float-1"/>
-        <path d="M700,50 Q720,30 740,50 Q760,70 780,50 Q800,30 820,50" class="doodle-float-3"/>
       </g>
-      <!-- Dotted circles -->
-      <g stroke="var(--color-accent)" stroke-width="1.5" fill="none" stroke-dasharray="4,6" opacity="0.15">
+      <g stroke="var(--color-accent)" stroke-width="1.2" fill="none" stroke-dasharray="4,6" opacity="0.12">
         <circle cx="1350" cy="450" r="40" class="doodle-spin"/>
         <circle cx="100" cy="200" r="30" class="doodle-spin-reverse"/>
-        <circle cx="750" cy="800" r="25" class="doodle-spin"/>
       </g>
-      <!-- Arrows -->
-      <g stroke="var(--color-primary)" stroke-width="1.5" fill="none" opacity="0.1" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M1200,750 C1220,720 1250,710 1280,730" class="doodle-float-2"/>
-        <path d="M1270,725 l10,5 -3,-10" class="doodle-float-2"/>
-        <path d="M300,150 C320,120 350,110 380,130" class="doodle-float-1"/>
-        <path d="M370,125 l10,5 -3,-10" class="doodle-float-1"/>
-      </g>
-      <!-- Hand-drawn underline scribble (under the name area) -->
-      <path d="M140,520 Q300,510 460,520 Q350,530 140,520" stroke="var(--color-accent)" stroke-width="2" fill="rgba(200,149,108,0.08)" opacity="0.5" class="doodle-float-1"/>
     </svg>
 
     <div class="container">
@@ -73,14 +65,10 @@
         <!-- Left: Text Content -->
         <div class="hero-content">
           <p class="hero-greeting">
-            <svg class="greeting-arrow" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round"><path d="M4,20 C8,8 18,4 24,8"/><path d="M20,4 l4,4 -6,2"/></svg>
+            <svg class="greeting-pencil" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round"><path d="M4,20 C8,8 18,4 24,8"/><path d="M20,4 l4,4 -6,2"/></svg>
             Hello, I'm
           </p>
-          <h1 class="hero-name">
-            <span class="name-outline">Assna</span>
-            <span class="name-filled">V S</span>
-          </h1>
-          <!-- Hand-drawn underline SVG -->
+          <h1 class="hero-name">Assna V S</h1>
           <svg class="hand-underline" viewBox="0 0 320 12" xmlns="http://www.w3.org/2000/svg">
             <path d="M2,8 Q40,2 80,7 Q120,12 160,6 Q200,1 240,8 Q280,14 318,6" stroke="var(--color-accent)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
           </svg>
@@ -115,103 +103,60 @@
           </div>
         </div>
 
-        <!-- Right: Coloring Book Illustration -->
+        <!-- Right: Sketchbook Data Visualization -->
         <div class="hero-visual">
-          <div class="coloring-canvas">
-            <!-- Notebook/sketchbook frame -->
-            <svg class="sketch-frame" viewBox="0 0 420 480" xmlns="http://www.w3.org/2000/svg">
-              <!-- Paper background -->
-              <rect x="10" y="10" width="400" height="460" rx="8" fill="#FEFCF8" stroke="var(--color-primary)" stroke-width="2.5"/>
-              <!-- Notebook holes -->
-              <circle cx="35" cy="60" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
-              <circle cx="35" cy="130" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
-              <circle cx="35" cy="200" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
-              <circle cx="35" cy="270" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
-              <circle cx="35" cy="340" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
-              <circle cx="35" cy="410" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
-              <!-- Notebook margin line -->
-              <line x1="55" y1="10" x2="55" y2="470" stroke="#E8C4C4" stroke-width="1" opacity="0.5"/>
-              <!-- Ruled lines -->
-              <g stroke="#D4CFC5" stroke-width="0.5" opacity="0.4">
-                <line x1="55" y1="80" x2="400" y2="80"/>
-                <line x1="55" y1="110" x2="400" y2="110"/>
-                <line x1="55" y1="140" x2="400" y2="140"/>
-                <line x1="55" y1="170" x2="400" y2="170"/>
-                <line x1="55" y1="200" x2="400" y2="200"/>
-                <line x1="55" y1="230" x2="400" y2="230"/>
-                <line x1="55" y1="260" x2="400" y2="260"/>
-                <line x1="55" y1="290" x2="400" y2="290"/>
-                <line x1="55" y1="320" x2="400" y2="320"/>
-                <line x1="55" y1="350" x2="400" y2="350"/>
-                <line x1="55" y1="380" x2="400" y2="380"/>
-                <line x1="55" y1="410" x2="400" y2="410"/>
-                <line x1="55" y1="440" x2="400" y2="440"/>
-              </g>
-
-              <!-- Hand-drawn bar chart (colored in watercolor style) -->
-              <g transform="translate(80, 160)">
-                <!-- Bars with watercolor fill -->
-                <rect x="0" y="80" width="35" height="80" rx="3" fill="rgba(75,126,114,0.2)" stroke="var(--color-primary)" stroke-width="2"/>
-                <rect x="50" y="50" width="35" height="110" rx="3" fill="rgba(200,149,108,0.25)" stroke="var(--color-primary)" stroke-width="2"/>
-                <rect x="100" y="20" width="35" height="140" rx="3" fill="rgba(75,126,114,0.3)" stroke="var(--color-primary)" stroke-width="2"/>
-                <rect x="150" y="60" width="35" height="100" rx="3" fill="rgba(200,149,108,0.2)" stroke="var(--color-primary)" stroke-width="2"/>
-                <rect x="200" y="10" width="35" height="150" rx="3" fill="rgba(143,181,163,0.35)" stroke="var(--color-primary)" stroke-width="2"/>
-                <!-- Axis lines (hand-drawn feel) -->
-                <path d="M-5,162 Q120,160 250,162" stroke="var(--color-primary)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-                <path d="M-3,0 Q-5,80 -3,162" stroke="var(--color-primary)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-                <!-- Trend line -->
-                <path d="M15,75 Q65,42 115,15 Q165,55 215,5" stroke="var(--color-accent)" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="6,4"/>
-                <!-- Small arrow on trend -->
-                <path d="M210,8 l8,-5 -2,8" stroke="var(--color-accent)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-              </g>
-
-              <!-- Pie chart doodle -->
-              <g transform="translate(310, 100)">
-                <circle cx="0" cy="0" r="35" fill="none" stroke="var(--color-primary)" stroke-width="2"/>
-                <path d="M0,0 L0,-35 A35,35 0 0,1 30,17 Z" fill="rgba(200,149,108,0.25)" stroke="var(--color-primary)" stroke-width="1.5"/>
-                <path d="M0,0 L30,17 A35,35 0 0,1 -20,28 Z" fill="rgba(75,126,114,0.2)" stroke="var(--color-primary)" stroke-width="1.5"/>
-                <path d="M0,0 L-20,28 A35,35 0 0,1 0,-35 Z" fill="rgba(143,181,163,0.25)" stroke="var(--color-primary)" stroke-width="1.5"/>
-              </g>
-
-              <!-- "Data" text in sketchy handwriting -->
-              <text x="75" y="55" font-family="'Playfair Display', serif" font-size="28" font-weight="700" fill="var(--color-primary)" opacity="0.9">Data Stories</text>
-
-              <!-- Small doodles -->
-              <!-- Lightbulb -->
-              <g transform="translate(330, 380)" stroke="var(--color-accent)" stroke-width="1.5" fill="none" opacity="0.6">
-                <path d="M0,-20 Q-12,-10 -8,5 Q-6,10 6,10 Q8,5 12,-10 Q12,-20 0,-20"/>
-                <line x1="-4" y1="12" x2="4" y2="12"/>
-                <line x1="-3" y1="15" x2="3" y2="15"/>
-                <path d="M-3,-25 l0,-6 M3,-25 l0,-6 M-8,-22 l-4,-4 M8,-22 l4,-4"/>
-              </g>
-              <!-- Coffee cup -->
-              <g transform="translate(80, 385)" stroke="var(--color-primary)" stroke-width="1.5" fill="none" opacity="0.4">
-                <path d="M0,0 Q0,20 5,25 Q10,28 20,28 Q25,25 25,0"/>
-                <path d="M25,5 Q35,5 35,15 Q35,22 25,20"/>
-                <path d="M8,-5 Q9,-10 10,-5 M14,-5 Q15,-12 16,-5"/>
-              </g>
-              <!-- Small Python logo sketch -->
-              <g transform="translate(160, 400)" stroke="var(--color-secondary)" stroke-width="1.5" fill="none" opacity="0.4">
-                <path d="M0,-8 Q0,-14 6,-14 Q12,-14 12,-8 L12,4 Q12,10 6,10 Q0,10 0,4Z"/>
-                <circle cx="4" cy="-9" r="1.5" fill="var(--color-secondary)"/>
-              </g>
-              <!-- SQL brackets -->
-              <text x="220" y="420" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="none" stroke="var(--color-secondary)" stroke-width="0.8" opacity="0.35">{SQL}</text>
-              <!-- Scatter dots -->
-              <g fill="var(--color-accent)" opacity="0.3">
-                <circle cx="280" cy="400" r="3"/>
-                <circle cx="295" cy="390" r="2"/>
-                <circle cx="275" cy="415" r="2.5"/>
-                <circle cx="305" cy="405" r="2"/>
-                <circle cx="290" cy="425" r="3"/>
-              </g>
+          <div class="sketchbook-frame">
+            <svg class="sketch-chart" viewBox="0 0 400 380" xmlns="http://www.w3.org/2000/svg">
+              <!-- Faint grid -->
+              <line x1="60" y1="20" x2="60" y2="280" stroke="var(--sketch-line-color)" stroke-width="1" stroke-dasharray="4 3" opacity="0.4"/>
+              <line x1="60" y1="280" x2="370" y2="280" stroke="var(--sketch-line-color)" stroke-width="1" stroke-dasharray="4 3" opacity="0.4"/>
+              <!-- Y-axis labels -->
+              <text x="45" y="283" class="sketch-label">0</text>
+              <text x="38" y="218" class="sketch-label">25</text>
+              <text x="38" y="153" class="sketch-label">50</text>
+              <text x="38" y="88" class="sketch-label">75</text>
+              <!-- Bar: SQL -->
+              <rect x="85" y="170" width="45" height="110" rx="4" class="sketch-bar bar-watercolor-mint"/>
+              <rect x="85" y="170" width="45" height="110" rx="4" class="sketch-bar-outline"/>
+              <text x="107" y="305" class="sketch-bar-label">SQL</text>
+              <!-- Bar: Python -->
+              <rect x="155" y="110" width="45" height="170" rx="4" class="sketch-bar bar-watercolor-peach"/>
+              <rect x="155" y="110" width="45" height="170" rx="4" class="sketch-bar-outline"/>
+              <text x="177" y="305" class="sketch-bar-label">Python</text>
+              <!-- Bar: Power BI -->
+              <rect x="225" y="70" width="45" height="210" rx="4" class="sketch-bar bar-watercolor-lavender"/>
+              <rect x="225" y="70" width="45" height="210" rx="4" class="sketch-bar-outline"/>
+              <text x="237" y="305" class="sketch-bar-label">Power BI</text>
+              <!-- Bar: Excel -->
+              <rect x="295" y="140" width="45" height="140" rx="4" class="sketch-bar bar-watercolor-sky"/>
+              <rect x="295" y="140" width="45" height="140" rx="4" class="sketch-bar-outline"/>
+              <text x="312" y="305" class="sketch-bar-label">Excel</text>
+              <!-- Wobbly trend line -->
+              <path d="M107,165 C135,148 155,108 177,105 C200,102 225,68 247,65 C270,62 295,135 317,133" class="sketch-trend-line" fill="none"/>
+              <circle cx="247" cy="65" r="5" class="sketch-trend-dot"/>
+              <!-- Doodle decorations -->
+              <path d="M350,30 l4,12 12,4 -12,4 -4,12 -4,-12 -12,-4 12,-4z" class="sketch-doodle-star doodle-float-1"/>
+              <path d="M80,35 l2,6 6,2 -6,2 -2,6 -2,-6 -6,-2 6,-2z" class="sketch-doodle-star doodle-float-2"/>
+              <path d="M310,320 q10,-8 20,0 q10,8 20,0 q10,-8 20,0" class="sketch-squiggle"/>
+              <circle cx="370" cy="55" r="8" class="sketch-doodle-circle doodle-float-3"/>
+              <!-- Title -->
+              <text x="210" y="355" class="sketch-title" text-anchor="middle">My Skills</text>
             </svg>
+            <!-- Floating stat pills (neumorphic) -->
+            <div class="clay-pill clay-pill-1">
+              <span class="pill-number">8+</span>
+              <span class="pill-label">Certs</span>
+            </div>
+            <div class="clay-pill clay-pill-2">
+              <span class="pill-number">7</span>
+              <span class="pill-label">Projects</span>
+            </div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Skill marquee (styled like notebook tape) -->
+    <!-- Neumorphic groove marquee -->
     <div class="hero-marquee">
       <div class="marquee-track">
         <span>Data Analysis</span>
@@ -278,7 +223,7 @@
   </section>
 
   <!-- ===== Skills ===== -->
-  <section class="section" id="skills" style="background: rgba(181, 201, 195, 0.15);">
+  <section class="section" id="skills">
     <div class="container">
       <h2 class="section-title reveal">Skills</h2>
       <p class="section-subtitle reveal">Domain expertise & technical toolkit</p>
@@ -537,7 +482,7 @@
   </section>
 
   <!-- ===== Education ===== -->
-  <section class="section" id="education" style="background: rgba(181, 201, 195, 0.15);">
+  <section class="section" id="education">
     <div class="container">
       <h2 class="section-title reveal">Education</h2>
       <p class="section-subtitle reveal">Academic journey</p>
