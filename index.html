@@ -1,669 +1,608 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Assna VS - Portfolio</title>
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- ===================== CUSTOM STYLE SECTION ===================== -->
-  <style>
-    /* 🎨 --- COLOR PALETTE (EASILY EDITABLE) --- */
-    :root {
-      --color-primary: #6B4226;  /* Deep brown */
-      --color-secondary: #A45A3D; /* Copper tone */
-      --color-accent: #D9BF77;   /* Golden beige */
-      --color-light: #E8DAB2;    /* Cream background */
-      --color-neutral: #C4B6A6;  /* Sand tone */
-      --color-text-dark: #3B2F2F; /* Dark text */
-      --color-text-light: #F8F4EC; /* Light text */
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    /* 💫 Typing animation for hero subtitle */
-    .typing {
-      overflow: hidden;
-      white-space: nowrap;
-      border-right: 3px solid var(--color-accent);
-      width: 0;
-      display: inline-block;
-      animation: typing 4s steps(40, end) forwards, blink 0.8s step-end infinite;
-    }
-
-    @keyframes typing {
-      from { width: 0; }
-      to { width: 100%; }
-    }
-
-    @keyframes blink {
-      0%, 100% { border-color: transparent; }
-      50% { border-color: var(--color-accent); }
-    }
-
-    /* 🌟 Hover glow effects */
-    .hover-glow:hover {
-      box-shadow: 0 0 12px var(--color-accent);
-      transform: scale(1.03);
-      transition: all 0.3s ease;
-    }
-
-    /* ✨ Section background variations */
-    .section-light {
-      background-color: var(--color-light);
-      color: var(--color-text-dark);
-    }
-    .section-neutral {
-      background-color: var(--color-neutral);
-      color: var(--color-text-dark);
-    }
-    .section-primary {
-      background: linear-gradient(to right, var(--color-primary), var(--color-secondary), var(--color-accent));
-      color: var(--color-text-light);
-    }
-
-    /* Button styles */
-    .btn-primary {
-      background-color: var(--color-accent);
-      color: var(--color-primary);
-      padding: 0.75rem 1.5rem;
-      border-radius: 0.5rem;
-      font-weight: 600;
-      transition: all 0.3s ease;
-    }
-    .btn-primary:hover {
-      background-color: var(--color-secondary);
-      color: var(--color-light);
-    }
-
-    .btn-outline {
-      border: 2px solid var(--color-light);
-      color: var(--color-light);
-      padding: 0.75rem 1.5rem;
-      border-radius: 0.5rem;
-      font-weight: 600;
-      transition: all 0.3s ease;
-    }
-    .btn-outline:hover {
-      background-color: var(--color-light);
-      color: var(--color-primary);
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assna V S | Data Analyst Portfolio</title>
+  <meta name="description" content="Portfolio of Assna V S — Data Analytics, Data Science & Business Intelligence specialist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
+<body>
 
-
-
-<body style="background-color: var(--color-light); color: var(--color-text-dark);">
-  
-  <!-- Navigation -->
-  <nav class="fixed top-0 w-full shadow-md z-50" style="background-color: var(--color-light);">
-    <div class="container mx-auto px-6 py-4">
-      <div class="flex justify-between items-center">
-        <div class="text-xl font-bold" style="color: var(--color-primary);">Assna VS</div>
-        <div class="hidden md:flex space-x-6">
-          <a href="#home" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'" class="transition">HOME</a>
-          <a href="#about" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'" class="transition">ABOUT</a>
-          <a href="#skills" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'" class="transition">SKILLS</a>
-          <a href="#projects" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'" class="transition">PROJECTS</a>
-          <a href="#research" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'" class="transition">RESEARCH</a>
-          <a href="#contact" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'" class="transition">CONTACT</a>
-        </div>
-        <button class="md:hidden" style="color: var(--color-text-dark);" id="menu-toggle">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
-        </button>
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#home" class="nav-logo">Assna.</a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
       </div>
-      <div class="md:hidden hidden mt-4" id="mobile-menu">
-        <a href="#home" class="block py-2 transition" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'">HOME</a>
-        <a href="#about" class="block py-2 transition" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'">ABOUT</a>
-        <a href="#skills" class="block py-2 transition" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'">SKILLS</a>
-        <a href="#projects" class="block py-2 transition" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'">PROJECTS</a>
-        <a href="#research" class="block py-2 transition" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'">RESEARCH</a>
-        <a href="#contact" class="block py-2 transition" style="color: var(--color-text-dark);" onmouseover="this.style.color='var(--color-secondary)'" onmouseout="this.style.color='var(--color-text-dark)'">CONTACT</a>
-      </div>
+      <button class="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </div>
   </nav>
 
-  <!-- Enhanced Home Section -->
-<section id="home" class="section-primary relative min-h-screen flex flex-col md:flex-row items-center justify-center overflow-hidden pt-20">
+  <!-- ===== Hero (Coloring Book Style) ===== -->
+  <section class="hero" id="home">
+    <!-- SVG Doodle Background -->
+    <svg class="hero-doodles" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+      <!-- Scattered stars -->
+      <g class="doodle-stars" stroke="var(--color-primary)" stroke-width="1.5" fill="none" opacity="0.18">
+        <path d="M120,80 l5,-15 5,15 -13,-9 h16z" class="doodle-float-1"/>
+        <path d="M1300,120 l4,-12 4,12 -10,-7 h12z" class="doodle-float-2"/>
+        <path d="M200,700 l3,-10 3,10 -8,-6 h10z" class="doodle-float-3"/>
+        <path d="M1100,650 l5,-15 5,15 -13,-9 h16z" class="doodle-float-1"/>
+        <path d="M800,100 l3,-10 3,10 -8,-6 h10z" class="doodle-float-2"/>
+        <path d="M50,400 l4,-12 4,12 -10,-7 h12z" class="doodle-float-3"/>
+      </g>
+      <!-- Squiggly lines -->
+      <g stroke="var(--color-secondary)" stroke-width="1.8" fill="none" opacity="0.12" stroke-linecap="round">
+        <path d="M1250,200 Q1270,180 1290,200 Q1310,220 1330,200 Q1350,180 1370,200" class="doodle-float-2"/>
+        <path d="M80,600 Q100,580 120,600 Q140,620 160,600" class="doodle-float-1"/>
+        <path d="M700,50 Q720,30 740,50 Q760,70 780,50 Q800,30 820,50" class="doodle-float-3"/>
+      </g>
+      <!-- Dotted circles -->
+      <g stroke="var(--color-accent)" stroke-width="1.5" fill="none" stroke-dasharray="4,6" opacity="0.15">
+        <circle cx="1350" cy="450" r="40" class="doodle-spin"/>
+        <circle cx="100" cy="200" r="30" class="doodle-spin-reverse"/>
+        <circle cx="750" cy="800" r="25" class="doodle-spin"/>
+      </g>
+      <!-- Arrows -->
+      <g stroke="var(--color-primary)" stroke-width="1.5" fill="none" opacity="0.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1200,750 C1220,720 1250,710 1280,730" class="doodle-float-2"/>
+        <path d="M1270,725 l10,5 -3,-10" class="doodle-float-2"/>
+        <path d="M300,150 C320,120 350,110 380,130" class="doodle-float-1"/>
+        <path d="M370,125 l10,5 -3,-10" class="doodle-float-1"/>
+      </g>
+      <!-- Hand-drawn underline scribble (under the name area) -->
+      <path d="M140,520 Q300,510 460,520 Q350,530 140,520" stroke="var(--color-accent)" stroke-width="2" fill="rgba(200,149,108,0.08)" opacity="0.5" class="doodle-float-1"/>
+    </svg>
 
-  <!-- Decorative background glow -->
-  <div class="absolute inset-0 blur-3xl opacity-70" style="background: linear-gradient(to bottom right, var(--color-primary), var(--color-secondary), var(--color-accent));"></div>
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Left: Text Content -->
+        <div class="hero-content">
+          <p class="hero-greeting">
+            <svg class="greeting-arrow" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round"><path d="M4,20 C8,8 18,4 24,8"/><path d="M20,4 l4,4 -6,2"/></svg>
+            Hello, I'm
+          </p>
+          <h1 class="hero-name">
+            <span class="name-outline">Assna</span>
+            <span class="name-filled">V S</span>
+          </h1>
+          <!-- Hand-drawn underline SVG -->
+          <svg class="hand-underline" viewBox="0 0 320 12" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2,8 Q40,2 80,7 Q120,12 160,6 Q200,1 240,8 Q280,14 318,6" stroke="var(--color-accent)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          </svg>
+          <p class="hero-role">Data Analyst</p>
+          <div class="typing-wrapper">
+            <span id="typing-text"></span><span class="typing-cursor"></span>
+          </div>
+          <p class="hero-description">
+            I craft clean, data-driven insights that make business decisions effortless.
+            My approach combines analytical thinking with practical visualization.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3,8 h10 M10,4 l3,4 -3,4"/></svg>
+            </a>
+            <a href="assets/AssnaVS_Resume.pdf" download class="btn btn-secondary">
+              Download CV
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8,2 v9 M4,8 l4,4 4,-4 M3,14 h10"/></svg>
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="mailto:assnavs17@gmail.com" class="hero-social-icon" aria-label="Email">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </a>
+            <a href="https://github.com/assnavs" target="_blank" rel="noopener noreferrer" class="hero-social-icon" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/assna-vs-2364b8256" target="_blank" rel="noopener noreferrer" class="hero-social-icon" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
 
-  <!-- Left content -->
-  <div class="z-10 flex-1 px-8 md:px-20 text-center md:text-left">
-    <h1 class="text-4xl md:text-7xl font-extrabold leading-tight mb-4 drop-shadow-lg" style="color: var(--color-text-light);">
-      Hi, I'm <span style="color: var(--color-accent);">Assna V S</span>
-    </h1>
+        <!-- Right: Coloring Book Illustration -->
+        <div class="hero-visual">
+          <div class="coloring-canvas">
+            <!-- Notebook/sketchbook frame -->
+            <svg class="sketch-frame" viewBox="0 0 420 480" xmlns="http://www.w3.org/2000/svg">
+              <!-- Paper background -->
+              <rect x="10" y="10" width="400" height="460" rx="8" fill="#FEFCF8" stroke="var(--color-primary)" stroke-width="2.5"/>
+              <!-- Notebook holes -->
+              <circle cx="35" cy="60" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
+              <circle cx="35" cy="130" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
+              <circle cx="35" cy="200" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
+              <circle cx="35" cy="270" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
+              <circle cx="35" cy="340" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
+              <circle cx="35" cy="410" r="6" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
+              <!-- Notebook margin line -->
+              <line x1="55" y1="10" x2="55" y2="470" stroke="#E8C4C4" stroke-width="1" opacity="0.5"/>
+              <!-- Ruled lines -->
+              <g stroke="#D4CFC5" stroke-width="0.5" opacity="0.4">
+                <line x1="55" y1="80" x2="400" y2="80"/>
+                <line x1="55" y1="110" x2="400" y2="110"/>
+                <line x1="55" y1="140" x2="400" y2="140"/>
+                <line x1="55" y1="170" x2="400" y2="170"/>
+                <line x1="55" y1="200" x2="400" y2="200"/>
+                <line x1="55" y1="230" x2="400" y2="230"/>
+                <line x1="55" y1="260" x2="400" y2="260"/>
+                <line x1="55" y1="290" x2="400" y2="290"/>
+                <line x1="55" y1="320" x2="400" y2="320"/>
+                <line x1="55" y1="350" x2="400" y2="350"/>
+                <line x1="55" y1="380" x2="400" y2="380"/>
+                <line x1="55" y1="410" x2="400" y2="410"/>
+                <line x1="55" y1="440" x2="400" y2="440"/>
+              </g>
 
-    <!-- Typing animation -->
-    <h2 class="typing text-lg md:text-3xl font-semibold mb-6" style="color: var(--color-accent);">
-      MCA Student | Aspiring AI & Web Developer
-    </h2>
+              <!-- Hand-drawn bar chart (colored in watercolor style) -->
+              <g transform="translate(80, 160)">
+                <!-- Bars with watercolor fill -->
+                <rect x="0" y="80" width="35" height="80" rx="3" fill="rgba(75,126,114,0.2)" stroke="var(--color-primary)" stroke-width="2"/>
+                <rect x="50" y="50" width="35" height="110" rx="3" fill="rgba(200,149,108,0.25)" stroke="var(--color-primary)" stroke-width="2"/>
+                <rect x="100" y="20" width="35" height="140" rx="3" fill="rgba(75,126,114,0.3)" stroke="var(--color-primary)" stroke-width="2"/>
+                <rect x="150" y="60" width="35" height="100" rx="3" fill="rgba(200,149,108,0.2)" stroke="var(--color-primary)" stroke-width="2"/>
+                <rect x="200" y="10" width="35" height="150" rx="3" fill="rgba(143,181,163,0.35)" stroke="var(--color-primary)" stroke-width="2"/>
+                <!-- Axis lines (hand-drawn feel) -->
+                <path d="M-5,162 Q120,160 250,162" stroke="var(--color-primary)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <path d="M-3,0 Q-5,80 -3,162" stroke="var(--color-primary)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <!-- Trend line -->
+                <path d="M15,75 Q65,42 115,15 Q165,55 215,5" stroke="var(--color-accent)" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="6,4"/>
+                <!-- Small arrow on trend -->
+                <path d="M210,8 l8,-5 -2,8" stroke="var(--color-accent)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              </g>
 
-    <p class="text-sm md:text-lg max-w-xl mx-auto md:mx-0 leading-relaxed mb-8" style="color: var(--color-text-light);">
-      I'm a passionate developer with a strong interest in <span class="font-semibold" style="color: var(--color-accent);">Artificial Intelligence</span> and <span class="font-semibold" style="color: var(--color-accent);">Web Development</span>. 
-      I build modern, interactive, and impactful web applications that blend creativity with logic.
-    </p>
+              <!-- Pie chart doodle -->
+              <g transform="translate(310, 100)">
+                <circle cx="0" cy="0" r="35" fill="none" stroke="var(--color-primary)" stroke-width="2"/>
+                <path d="M0,0 L0,-35 A35,35 0 0,1 30,17 Z" fill="rgba(200,149,108,0.25)" stroke="var(--color-primary)" stroke-width="1.5"/>
+                <path d="M0,0 L30,17 A35,35 0 0,1 -20,28 Z" fill="rgba(75,126,114,0.2)" stroke="var(--color-primary)" stroke-width="1.5"/>
+                <path d="M0,0 L-20,28 A35,35 0 0,1 0,-35 Z" fill="rgba(143,181,163,0.25)" stroke="var(--color-primary)" stroke-width="1.5"/>
+              </g>
 
-    <!-- Buttons -->
-    <div class="flex flex-col sm:flex-row gap-4 md:gap-6 justify-center md:justify-start">
-      <a href="#projects" class="btn-primary px-6 py-3 rounded-lg font-semibold shadow-md hover:scale-105 hover:shadow-lg transition-all duration-300">
-        View Projects
-      </a>
+              <!-- "Data" text in sketchy handwriting -->
+              <text x="75" y="55" font-family="'Playfair Display', serif" font-size="28" font-weight="700" fill="var(--color-primary)" opacity="0.9">Data Stories</text>
 
-      <a href="assna1.pdf" download class="btn-outline px-6 py-3 rounded-lg font-semibold hover:scale-105 transition-all duration-300">
-        Download CV
-      </a>
-    </div>
-
-    <!-- Scroll indicator -->
-    <div class="mt-12 flex justify-center md:justify-start">
-      <div class="w-6 h-10 rounded-full flex items-start justify-center p-1" style="border: 2px solid var(--color-text-light);">
-        <div class="w-1 h-3 rounded-full animate-bounce" style="background-color: var(--color-text-light);"></div>
+              <!-- Small doodles -->
+              <!-- Lightbulb -->
+              <g transform="translate(330, 380)" stroke="var(--color-accent)" stroke-width="1.5" fill="none" opacity="0.6">
+                <path d="M0,-20 Q-12,-10 -8,5 Q-6,10 6,10 Q8,5 12,-10 Q12,-20 0,-20"/>
+                <line x1="-4" y1="12" x2="4" y2="12"/>
+                <line x1="-3" y1="15" x2="3" y2="15"/>
+                <path d="M-3,-25 l0,-6 M3,-25 l0,-6 M-8,-22 l-4,-4 M8,-22 l4,-4"/>
+              </g>
+              <!-- Coffee cup -->
+              <g transform="translate(80, 385)" stroke="var(--color-primary)" stroke-width="1.5" fill="none" opacity="0.4">
+                <path d="M0,0 Q0,20 5,25 Q10,28 20,28 Q25,25 25,0"/>
+                <path d="M25,5 Q35,5 35,15 Q35,22 25,20"/>
+                <path d="M8,-5 Q9,-10 10,-5 M14,-5 Q15,-12 16,-5"/>
+              </g>
+              <!-- Small Python logo sketch -->
+              <g transform="translate(160, 400)" stroke="var(--color-secondary)" stroke-width="1.5" fill="none" opacity="0.4">
+                <path d="M0,-8 Q0,-14 6,-14 Q12,-14 12,-8 L12,4 Q12,10 6,10 Q0,10 0,4Z"/>
+                <circle cx="4" cy="-9" r="1.5" fill="var(--color-secondary)"/>
+              </g>
+              <!-- SQL brackets -->
+              <text x="220" y="420" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="none" stroke="var(--color-secondary)" stroke-width="0.8" opacity="0.35">{SQL}</text>
+              <!-- Scatter dots -->
+              <g fill="var(--color-accent)" opacity="0.3">
+                <circle cx="280" cy="400" r="3"/>
+                <circle cx="295" cy="390" r="2"/>
+                <circle cx="275" cy="415" r="2.5"/>
+                <circle cx="305" cy="405" r="2"/>
+                <circle cx="290" cy="425" r="3"/>
+              </g>
+            </svg>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
 
-  <!-- Right image -->
-  <div class="z-10 flex-1 flex justify-center mt-10 md:mt-0">
-    <img 
-      src="m.jpg" 
-      alt="Assna VS"
-      class="rounded-full w-60 h-60 md:w-[400px] md:h-[400px] object-cover shadow-2xl hover:scale-105 transition-transform duration-500"
-      style="border: 4px solid var(--color-text-light);"
-    />
-  </div>
-</section>
-
-
-  <!-- About Section -->
-  <section id="about" class="section-light py-20 px-6">
-    <div class="container mx-auto max-w-4xl text-center">
-      <h2 class="text-4xl font-bold mb-8" style="color: var(--color-primary);">About Me</h2>
-      <p class="leading-relaxed mb-6" style="color: var(--color-text-dark);">
-        I am <strong>Assna V.S</strong>, an MCA student passionate about merging technology, creativity, and innovation
-        to build intelligent and user-friendly digital solutions. My background in <strong>Bachelor of Computer Applications (BCA)</strong> 
-        and hands-on experience with full-stack and AI-based projects have shaped me into a versatile and curious developer.
-      </p>
-  
-      <p class="leading-relaxed mb-6" style="color: var(--color-text-dark);">
-        I've worked on impactful projects such as <strong>CleanWave</strong> (Laundry Management System),
-        <strong>AshaWorker</strong> (Community Health Platform), and <strong>SmartPDF Chat</strong> — a Flask-based AI web app 
-        that enables users to interact with PDFs using natural language. These projects reflect my drive for problem-solving, 
-        efficiency, and innovation in real-world applications.
-      </p>
-  
-      <p class="leading-relaxed mb-6" style="color: var(--color-text-dark);">
-        My interests span across <strong>Artificial Intelligence</strong>, <strong>Cyber Security</strong>, 
-        and <strong>Data Science</strong>. I hold certifications in <em>Ethical Hacking</em>, <em>Python & Data Science</em>,
-        and <em>Prompt Engineering</em>, which deepen my understanding of both secure and smart systems development.
-      </p>
-  
-      <p class="leading-relaxed mb-8" style="color: var(--color-text-dark);">
-        Outside of academics, I've actively contributed to community initiatives through the 
-        <strong>National Service Scheme (NSS)</strong> and <strong>Rotaract Club</strong>, 
-        strengthening my teamwork, leadership, and communication skills. 
-        I aspire to evolve as an AI-driven software developer dedicated to creating technology that empowers people.
-      </p>
-  
-      <a href="assna1.pdf" download class="btn-primary px-8 py-3 rounded-lg transition inline-block">
-        Download Resume
-      </a>
+    <!-- Skill marquee (styled like notebook tape) -->
+    <div class="hero-marquee">
+      <div class="marquee-track">
+        <span>Data Analysis</span>
+        <span>Power BI</span>
+        <span>Python</span>
+        <span>SQL</span>
+        <span>EDA</span>
+        <span>Data Visualization</span>
+        <span>Business Intelligence</span>
+        <span>Excel</span>
+        <span>Data Analysis</span>
+        <span>Power BI</span>
+        <span>Python</span>
+        <span>SQL</span>
+        <span>EDA</span>
+        <span>Data Visualization</span>
+        <span>Business Intelligence</span>
+        <span>Excel</span>
+      </div>
     </div>
   </section>
-  
 
-  <!-- Skills Section -->
-  <section id="skills" class="section-neutral py-20 px-6">
-    <div class="container mx-auto max-w-5xl">
-      <h2 class="text-4xl font-bold mb-12 text-center" style="color: var(--color-primary);">Skills</h2>
-      <div class="rounded-xl shadow-lg p-8" style="background-color: var(--color-light);">
-
-        <!-- Soft Skills -->
-        <div class="mb-10">
-          <h3 class="text-2xl font-semibold mb-4" style="color: var(--color-secondary);">Soft Skills</h3>
-          <div class="flex flex-wrap gap-3">
-            <span class="px-4 py-2 rounded-lg text-sm" style="background-color: var(--color-neutral); color: var(--color-text-dark);">Problem-Solving and Analytical Thinking</span>
-            <span class="px-4 py-2 rounded-lg text-sm" style="background-color: var(--color-neutral); color: var(--color-text-dark);">Teamwork and Collaboration</span>
-            <span class="px-4 py-2 rounded-lg text-sm" style="background-color: var(--color-neutral); color: var(--color-text-dark);">Effective Communication</span>
-            <span class="px-4 py-2 rounded-lg text-sm" style="background-color: var(--color-neutral); color: var(--color-text-dark);">Adaptability and Time Management</span>
-            <span class="px-4 py-2 rounded-lg text-sm" style="background-color: var(--color-neutral); color: var(--color-text-dark);">Leadership and Initiative</span>
-            <span class="px-4 py-2 rounded-lg text-sm" style="background-color: var(--color-neutral); color: var(--color-text-dark);">Continuous Learning</span>
-            <span class="px-4 py-2 rounded-lg text-sm" style="background-color: var(--color-neutral); color: var(--color-text-dark);">Creative Thinking and Innovation</span>
+  <!-- ===== About ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <p class="section-subtitle reveal">Turning data into decisions</p>
+      <div class="about-content neu-card reveal">
+        <p>
+          I'm a Master of Computer Applications (MCA) candidate at LEAD College, Palakkad, specializing in
+          <strong>Data Analytics and Data Science</strong>. I combine strong technical skills in
+          Python, SQL, Microsoft Excel, and Power BI with a passion for uncovering patterns in data.
+        </p>
+        <p>
+          My experience spans data cleaning, exploratory data analysis (EDA), statistical analysis,
+          and interactive dashboard development. I'm skilled in transforming raw datasets into
+          actionable business insights using data visualization and analytical techniques.
+        </p>
+        <p>
+          I'm seeking entry-level opportunities as a <strong>Data Analyst</strong>,
+          <strong>Business Data Analyst</strong>, or <strong>Analytics Associate</strong>
+          to support data-driven decision-making in corporate environments.
+        </p>
+        <div class="about-highlights">
+          <div class="about-highlight-item">
+            <div class="number">8+</div>
+            <div class="label">Certifications</div>
           </div>
-        </div>
-
-        <!-- Hard Skills -->
-        <div class="mb-10">
-          <h3 class="text-2xl font-semibold mb-4" style="color: var(--color-secondary);">Hard Skills</h3>
-          <div class="grid md:grid-cols-2 gap-6">
-            <div>
-              <h4 class="font-semibold mb-3" style="color: var(--color-text-dark);">Programming Languages</h4>
-              <ul class="list-disc list-inside space-y-1" style="color: var(--color-text-dark);">
-                <li>Python</li>
-                <li>Java</li>
-                <li>C</li>
-                <li>HTML, CSS, JavaScript</li>
-              </ul>
-            </div>
-            <div>
-              <h4 class="font-semibold mb-3" style="color: var(--color-text-dark);">Technologies & Tools</h4>
-              <ul class="list-disc list-inside space-y-1" style="color: var(--color-text-dark);">
-                <li>Web Development (Front-end & Back-end)</li>
-                <li>Version Control: Git, GitHub</li>
-                <li>Database Management: MySQL, SQLite</li>
-                <li>Application Development & Testing</li>
-                <li>Penetration Testing</li>
-                <li>Vulnerability Assessment & Risk Analysis</li>
-                <li>Network Security & Ethical Hacking</li>
-                <li>Visual Studio Code</li>
-                <li>Operating Systems: Windows, Linux (basic)</li>
-                <li>Interest in Artificial Intelligence & Automation</li>
-              </ul>
-            </div>
+          <div class="about-highlight-item">
+            <div class="number">7</div>
+            <div class="label">Projects</div>
           </div>
-        </div>
-
-       <!-- Certifications -->
-<div class="mb-10">
-  <h3 class="text-2xl font-semibold mb-4" style="color: var(--color-secondary);">Certifications</h3>
-  <div class="space-y-3">
-    <div class="p-4 rounded-lg" style="background-color: var(--color-neutral);">
-      <h4 class="font-semibold" style="color: var(--color-text-dark);">Ethical Hacking Associate</h4>
-      <p class="text-sm" style="color: var(--color-text-dark);">EC-Council</p>
-    </div>
-
-    <div class="p-4 rounded-lg" style="background-color: var(--color-neutral);">
-      <h4 class="font-semibold" style="color: var(--color-text-dark);">Python and Data Science using Python</h4>
-      <p class="text-sm" style="color: var(--color-text-dark);">Hands-on Training Program</p>
-    </div>
-
-    <div class="p-4 rounded-lg" style="background-color: var(--color-neutral);">
-      <h4 class="font-semibold" style="color: var(--color-text-dark);">Cyber Security and Ethical Hacking</h4>
-      <p class="text-sm" style="color: var(--color-text-dark);">Certified Workshop Program</p>
-    </div>
-
-    <div class="p-4 rounded-lg" style="background-color: var(--color-neutral);">
-      <h4 class="font-semibold" style="color: var(--color-text-dark);">1-Day Flutter Development Workshop</h4>
-      <p class="text-sm" style="color: var(--color-text-dark);">Mobile App Development Training</p>
-    </div>
-
-    <div class="p-4 rounded-lg" style="background-color: var(--color-neutral);">
-      <h4 class="font-semibold" style="color: var(--color-text-dark);">1 Million Prompters Initiative Launch</h4>
-      <p class="text-sm" style="color: var(--color-text-dark);">Prompt Engineering Certification</p>
-    </div>
-
-    <div class="p-4 rounded-lg" style="background-color: var(--color-neutral);">
-      <h4 class="font-semibold" style="color: var(--color-text-dark);">Python Essentials 1</h4>
-      <p class="text-sm" style="color: var(--color-text-dark);">Cisco Networking Academy</p>
-    </div>
-  </div>
-
-  <!-- LinkedIn Certifications Link -->
-  <div class="mt-6 text-center">
-    <a href="https://www.linkedin.com/in/assna-vs-2364b8256/details/certifications/"
-       target="_blank"
-       style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'"
-       class="hover:underline font-medium">
-      🔗 View all certifications on LinkedIn
-    </a>
-  </div>
-</div>
-
-
-        <!-- Languages -->
-        <div class="mb-8">
-          <h3 class="text-2xl font-semibold mb-4" style="color: var(--color-secondary);">Languages</h3>
-          <div class="flex flex-wrap gap-4">
-            <div class="px-4 py-2 rounded-lg" style="background-color: var(--color-neutral);">
-              <span class="font-semibold" style="color: var(--color-text-dark);">English</span>
-              <span class="text-sm ml-2" style="color: var(--color-text-dark);">- Proficient</span>
-            </div>
-            <div class="px-4 py-2 rounded-lg" style="background-color: var(--color-neutral);">
-              <span class="font-semibold" style="color: var(--color-text-dark);">Malayalam</span>
-              <span class="text-sm ml-2" style="color: var(--color-text-dark);">- Native</span>
-            </div>
-            <div class="px-4 py-2 rounded-lg" style="background-color: var(--color-neutral);">
-              <span class="font-semibold" style="color: var(--color-text-dark);">Hindi</span>
-              <span class="text-sm ml-2" style="color: var(--color-text-dark);">- Intermediate</span>
-            </div>
+          <div class="about-highlight-item">
+            <div class="number">4</div>
+            <div class="label">Data Analytics Projects</div>
           </div>
-        </div>
-
-        <div class="text-center pt-4" style="border-top: 1px solid var(--color-neutral);">
-          <a href="assna1.pdf" download class="btn-primary px-8 py-3 rounded-lg transition inline-block">
-            Download Resume
-          </a>
+          <div class="about-highlight-item">
+            <div class="number">5+</div>
+            <div class="label">Tools & Technologies</div>
+          </div>
         </div>
       </div>
-  </div>
-</section>
+    </div>
+  </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="section-light py-20 px-6">
-    <div class="container mx-auto max-w-6xl">
-      <h2 class="text-4xl font-bold text-center mb-4" style="color: var(--color-primary);">Projects</h2>
-      <p class="text-center mb-12 max-w-3xl mx-auto" style="color: var(--color-text-dark);">
-        These projects demonstrate practical application of my skills, showcasing problem-solving abilities, technical expertise, and the creation of functional solutions.
-      </p>
-  <div class="grid md:grid-cols-3 gap-8">
-        <!-- CleanWave -->
-        <div class="rounded-xl shadow-md p-6 hover:shadow-xl transition hover-glow" style="background-color: var(--color-light);">
-          <div class="mb-4">
-            <span class="text-xs font-semibold uppercase tracking-wide" style="color: var(--color-secondary);">Laundry System Management</span>
+  <!-- ===== Skills ===== -->
+  <section class="section" id="skills" style="background: rgba(181, 201, 195, 0.15);">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+      <p class="section-subtitle reveal">Domain expertise & technical toolkit</p>
+
+      <!-- Domain Skills -->
+      <h3 class="skills-group-title reveal">Domain Skills</h3>
+      <div class="skills-grid reveal">
+        <div class="clay-card skill-card">
+          <h4>Data Analysis & BI</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Data Analysis</span>
+            <span class="skill-tag">EDA</span>
+            <span class="skill-tag">Statistical Analysis</span>
+            <span class="skill-tag">Data Interpretation</span>
           </div>
-          <h3 class="text-xl font-semibold mb-3" style="color: var(--color-primary);">CleanWave</h3>
-          <p class="mb-4" style="color: var(--color-text-dark);">A web-based laundry management system that allows users to place orders, track services, and manage donations, while admins can manage inventory and operations efficiently.</p>
-          <ul class="text-sm mb-4 space-y-1" style="color: var(--color-text-dark);">
-            <li>• Features include order tracking, billing, and customer management</li>
-            <li>• Focused on enhancing user experience and operational efficiency</li>
+        </div>
+        <div class="clay-card skill-card">
+          <h4>Data Visualization & Reporting</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Power BI Dashboards</span>
+            <span class="skill-tag">KPI Monitoring</span>
+            <span class="skill-tag">Business Reporting</span>
+            <span class="skill-tag">Data Visualization</span>
+          </div>
+        </div>
+        <div class="clay-card skill-card">
+          <h4>Programming & Data Processing</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Python (Pandas, NumPy)</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Data Cleaning</span>
+            <span class="skill-tag">Data Transformation</span>
+          </div>
+        </div>
+        <div class="clay-card skill-card">
+          <h4>Data Modeling & Analytics</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Regression Analysis</span>
+            <span class="skill-tag">Predictive Analytics</span>
+            <span class="skill-tag">Trend Analysis</span>
+            <span class="skill-tag">Data Insights</span>
+          </div>
+        </div>
+        <div class="clay-card skill-card">
+          <h4>Professional Skills</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Analytical Thinking</span>
+            <span class="skill-tag">Attention to Detail</span>
+            <span class="skill-tag">Communication</span>
+            <span class="skill-tag">Team Collaboration</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technical Skills -->
+      <h3 class="skills-group-title reveal">Technical Skills</h3>
+      <div class="neu-card reveal" style="margin-bottom: 24px;">
+        <div class="tech-skills-grid">
+          <div class="tech-category">
+            <h4>Languages</h4>
+            <div class="tech-pills">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">C</span>
+              <span class="tech-pill">C++</span>
+              <span class="tech-pill">Java</span>
+              <span class="tech-pill">PHP</span>
+              <span class="tech-pill">JavaScript</span>
+            </div>
+          </div>
+          <div class="tech-category">
+            <h4>Data Tools</h4>
+            <div class="tech-pills">
+              <span class="tech-pill">Pandas</span>
+              <span class="tech-pill">NumPy</span>
+              <span class="tech-pill">Matplotlib</span>
+              <span class="tech-pill">Microsoft Excel</span>
+            </div>
+          </div>
+          <div class="tech-category">
+            <h4>BI Tools</h4>
+            <div class="tech-pills">
+              <span class="tech-pill">Power BI</span>
+              <span class="tech-pill">Excel Pivot Tables</span>
+              <span class="tech-pill">Charts</span>
+            </div>
+          </div>
+          <div class="tech-category">
+            <h4>Database</h4>
+            <div class="tech-pills">
+              <span class="tech-pill">MySQL</span>
+              <span class="tech-pill">SQL</span>
+            </div>
+          </div>
+          <div class="tech-category">
+            <h4>Dev Tools</h4>
+            <div class="tech-pills">
+              <span class="tech-pill">Git</span>
+              <span class="tech-pill">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <h3 class="skills-group-title reveal">Certifications</h3>
+      <div class="cert-grid reveal">
+        <div class="clay-card cert-card">
+          <div class="cert-icon">1</div>
+          <div class="cert-info">
+            <h4>Power BI for Beginners</h4>
+            <p>Simplilearn &middot; Mar 2026</p>
+          </div>
+        </div>
+        <div class="clay-card cert-card">
+          <div class="cert-icon">2</div>
+          <div class="cert-info">
+            <h4>Excel Automation using ChatGPT</h4>
+            <p>Simplilearn &middot; Feb 2026</p>
+          </div>
+        </div>
+        <div class="clay-card cert-card">
+          <div class="cert-icon">3</div>
+          <div class="cert-info">
+            <h4>Quantium Data Analytics Job Simulation</h4>
+            <p>Forage &middot; Feb 2026</p>
+          </div>
+        </div>
+        <div class="clay-card cert-card">
+          <div class="cert-icon">4</div>
+          <div class="cert-info">
+            <h4>Deloitte Data Analytics Job Simulation</h4>
+            <p>Forage &middot; Feb 2026</p>
+          </div>
+        </div>
+        <div class="clay-card cert-card">
+          <div class="cert-icon">5</div>
+          <div class="cert-info">
+            <h4>Tata GenAI Data Analytics Job Simulation</h4>
+            <p>Forage &middot; Nov 2025</p>
+          </div>
+        </div>
+        <div class="clay-card cert-card">
+          <div class="cert-icon">6</div>
+          <div class="cert-info">
+            <h4>Introduction to Data Science</h4>
+            <p>Simplilearn &middot; Nov 2025</p>
+          </div>
+        </div>
+        <div class="clay-card cert-card">
+          <div class="cert-icon">7</div>
+          <div class="cert-info">
+            <h4>Python Essentials</h4>
+            <p>Cisco &middot; Aug 2025</p>
+          </div>
+        </div>
+        <div class="clay-card cert-card">
+          <div class="cert-icon">8</div>
+          <div class="cert-info">
+            <h4>Certified Cyber Security Analyst</h4>
+            <p>RedTeam Hacker Academy</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Languages -->
+      <div class="languages-row reveal">
+        <div class="lang-badge">English <span>(Proficient)</span></div>
+        <div class="lang-badge">Malayalam <span>(Native)</span></div>
+        <div class="lang-badge">Hindi <span>(Intermediate)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+      <p class="section-subtitle reveal">Data analytics & development work</p>
+
+      <div class="projects-grid">
+        <!-- Data Analytics Projects -->
+        <div class="clay-card project-card data-project reveal">
+          <div class="project-date">Mar 2026</div>
+          <h3>Global Cyber Attack Intelligence Dashboard</h3>
+          <div class="project-tech">Power BI</div>
+          <ul>
+            <li>Developed an interactive Power BI dashboard analyzing global cybersecurity incidents across industries and countries</li>
+            <li>Visualized cyber attack trends, financial impact, and threat severity using dynamic dashboards and maps</li>
+            <li>Implemented data filters and KPI indicators enabling real-time data exploration for threat intelligence insights</li>
           </ul>
-          <div class="mb-4">
-            <span class="text-xs font-semibold" style="color: var(--color-text-dark);">Tech Stack:</span>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">PHP</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">MySQL</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">HTML</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">CSS</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">JavaScript</span>
-            </div>
-          </div>
-          <a href="https://github.com/assnavs/CleanWave" target="_blank" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="font-medium hover:underline">View on GitHub →</a>
         </div>
 
-        <!-- AshaWorker -->
-        <div class="rounded-xl shadow-md p-6 hover:shadow-xl transition hover-glow" style="background-color: var(--color-light);">
-          <div class="mb-4">
-            <span class="text-xs font-semibold uppercase tracking-wide" style="color: var(--color-secondary);">Integrated Community Health Platform</span>
-          </div>
-          <h3 class="text-xl font-semibold mb-3" style="color: var(--color-primary);">AshaWorker</h3>
-          <p class="mb-4" style="color: var(--color-text-dark);">A community healthcare management system connecting Admins, Asha Workers, and Users. Enables pregnancy and vaccination tracking, report submission, and comprehensive health management.</p>
-          <div class="mb-4">
-            <span class="text-xs font-semibold" style="color: var(--color-text-dark);">Tech Stack:</span>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Django</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">MySQL</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">SCSS</span>
-            </div>
-          </div>
-          <a href="https://github.com/assnavs/AshaWorker" target="_blank" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="font-medium hover:underline">View on GitHub →</a>
+        <div class="clay-card project-card data-project reveal">
+          <div class="project-date">Feb 2026</div>
+          <h3>Customer Churn Analysis</h3>
+          <div class="project-tech">Python (EDA)</div>
+          <ul>
+            <li>Performed exploratory data analysis on telecom customer data to identify factors influencing churn</li>
+            <li>Cleaned and preprocessed datasets using Python Pandas for missing value handling and data transformation</li>
+            <li>Built data visualizations highlighting churn patterns across contract types and pricing plans</li>
+          </ul>
         </div>
 
-        <!-- Tic-Tac-Toe -->
-        <div class="rounded-xl shadow-md p-6 hover:shadow-xl transition hover-glow" style="background-color: var(--color-light);">
-          <div class="mb-4">
-            <span class="text-xs font-semibold uppercase tracking-wide" style="color: var(--color-secondary);">Word based game with AI opponent</span>
-          </div>
-          <h3 class="text-xl font-semibold mb-3" style="color: var(--color-primary);">Tic-Tac-Toe</h3>
-          <p class="mb-4" style="color: var(--color-text-dark);">An engaging web-based Tic-Tac-Toe game where players compete against an intelligent AI opponent. The game features multiple difficulty levels, allowing users to challenge themselves progressively.</p>
-          <div class="mb-4">
-            <span class="text-xs font-semibold" style="color: var(--color-text-dark);">Tech Stack:</span>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">HTML</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">CSS</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">JavaScript</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">AI</span>
-            </div>
-          </div>
-          <a href="https://github.com/assnavs/Tic-Tac-Toe" target="_blank" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="font-medium hover:underline">View on GitHub →</a>
+        <div class="clay-card project-card data-project reveal">
+          <div class="project-date">Jan 2026</div>
+          <h3>Student Performance Analytics</h3>
+          <div class="project-tech">SQL &amp; Python</div>
+          <ul>
+            <li>Designed relational tables in MySQL and performed SQL queries to analyze student performance trends</li>
+            <li>Evaluated correlations between gender, parental education, and test preparation</li>
+            <li>Presented insights using Python-based data visualization techniques</li>
+          </ul>
         </div>
 
-        <!-- Ludo -->
-        <div class="rounded-xl shadow-md p-6 hover:shadow-xl transition hover-glow" style="background-color: var(--color-light);">
-          <div class="mb-4">
-            <span class="text-xs font-semibold uppercase tracking-wide" style="color: var(--color-secondary);">Game Development</span>
-          </div>
-          <h3 class="text-xl font-semibold mb-3" style="color: var(--color-primary);">Ludo</h3>
-          <p class="mb-4" style="color: var(--color-text-dark);">A Python Turtle project that draws a complete, scalable Ludo board with colored homes, pawns, center diamond, and movement paths. Fully customizable and visually accurate.</p>
-          <div class="mb-4">
-            <span class="text-xs font-semibold" style="color: var(--color-text-dark);">Tech Stack:</span>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Python</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Turtle</span>
-            </div>
-          </div>
-          <a href="https://github.com/assnavs/Ludo" target="_blank" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="font-medium hover:underline">View on GitHub →</a>
+        <div class="clay-card project-card data-project reveal">
+          <div class="project-date">Jan 2026</div>
+          <h3>Sales Data Analysis</h3>
+          <div class="project-tech">Excel &amp; Python</div>
+          <ul>
+            <li>Cleaned and prepared retail sales datasets ensuring data accuracy and consistency</li>
+            <li>Performed exploratory data analysis using Excel Pivot Tables and Python Pandas</li>
+            <li>Generated insights on sales performance trends and profitability metrics</li>
+          </ul>
         </div>
 
-        <!-- Snake Game -->
-        <div class="rounded-xl shadow-md p-6 hover:shadow-xl transition hover-glow" style="background-color: var(--color-light);">
-          <div class="mb-4">
-            <span class="text-xs font-semibold uppercase tracking-wide" style="color: var(--color-secondary);">Classic Game</span>
-          </div>
-          <h3 class="text-xl font-semibold mb-3" style="color: var(--color-primary);">Snake Game</h3>
-          <p class="mb-4" style="color: var(--color-text-dark);">Classic Snake game built with Python Turtle. Eat food, grow your snake, and avoid collisions while tracking your high score! A fun and interactive game implementation.</p>
-          <div class="mb-4">
-            <span class="text-xs font-semibold" style="color: var(--color-text-dark);">Tech Stack:</span>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Python</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Turtle</span>
-            </div>
-          </div>
-          <a href="https://github.com/assnavs/Snake_game" target="_blank" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="font-medium hover:underline">View on GitHub →</a>
+        <!-- Web Development Projects -->
+        <div class="clay-card project-card web-project reveal">
+          <h3>AshaWorker</h3>
+          <div class="project-tech">Python Django, MySQL</div>
+          <ul>
+            <li>Developed a web-based healthcare management system connecting administrators, health workers, and community users</li>
+            <li>Implemented modules for pregnancy monitoring, vaccination tracking, and health query management</li>
+          </ul>
         </div>
 
-        <!-- SmartPdf -->
-        <div class="rounded-xl shadow-md p-6 hover:shadow-xl transition hover-glow" style="background-color: var(--color-light);">
-          <div class="mb-4">
-            <span class="text-xs font-semibold uppercase tracking-wide" style="color: var(--color-secondary);">AI Web Application</span>
-          </div>
-          <h3 class="text-xl font-semibold mb-3" style="color: var(--color-primary);">SmartPdf</h3>
-          <p class="mb-4" style="color: var(--color-text-dark);">SmartPDF Chat is a Flask-based AI web application where users can log in, upload PDF files, and chat with an AI assistant to get insights, summaries, and explanations from their uploaded PDFs.</p>
-          <div class="mb-4">
-            <span class="text-xs font-semibold" style="color: var(--color-text-dark);">Tech Stack:</span>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Python</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Flask</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">AI</span>
-            </div>
-          </div>
-          <a href="https://github.com/assnavs/SmartPdf" target="_blank" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="font-medium hover:underline">View on GitHub →</a>
+        <div class="clay-card project-card web-project reveal">
+          <h3>CleanWave</h3>
+          <div class="project-tech">PHP, JavaScript, MySQL</div>
+          <ul>
+            <li>Designed a web platform allowing customers to browse laundry services, place orders, and track service requests</li>
+            <li>Developed an admin dashboard for managing services, orders, and customer feedback</li>
+          </ul>
         </div>
 
-        <!-- Bloodbank -->
-        <div class="rounded-xl shadow-md p-6 hover:shadow-xl transition hover-glow" style="background-color: var(--color-light);">
-          <div class="mb-4">
-            <span class="text-xs font-semibold uppercase tracking-wide" style="color: var(--color-secondary);">Blood Bank Management System</span>
-          </div>
-          <h3 class="text-xl font-semibold mb-3" style="color: var(--color-primary);">Bloodbank</h3>
-          <p class="mb-4" style="color: var(--color-text-dark);">A full-stack web application that helps manage blood donation, inventory, and request operations digitally. Designed to streamline blood bank operations and connect donors with recipients efficiently.</p>
-          <div class="mb-4">
-            <span class="text-xs font-semibold" style="color: var(--color-text-dark);">Tech Stack:</span>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Python</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Flask</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">React</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">MySQL</span>
-            </div>
-          </div>
-          <a href="https://github.com/assnavs/Bloodbank" target="_blank" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="font-medium hover:underline">View on GitHub →</a>
-    </div>
-
-        <!-- AI Habit Assistant -->
-        <div class="rounded-xl shadow-md p-6 hover:shadow-xl transition hover-glow" style="background-color: var(--color-light);">
-          <div class="mb-4">
-            <span class="text-xs font-semibold uppercase tracking-wide" style="color: var(--color-secondary);">AI-Powered Habit Tracker</span>
-          </div>
-          <h3 class="text-xl font-semibold mb-3" style="color: var(--color-primary);">AI Habit Assistant</h3>
-          <p class="mb-4" style="color: var(--color-text-dark);">A smart web app where users can log their daily habits (sleep, study time, screen time, exercise, etc.), and the system analyzes data, predicts productivity, and suggests improvements using AI and Linear Regression.</p>
-          <div class="mb-4">
-            <span class="text-xs font-semibold" style="color: var(--color-text-dark);">Tech Stack:</span>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">HTML</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">CSS</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">JavaScript</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">AI</span>
-              <span class="px-2 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">ML</span>
-            </div>
-          </div>
-          <a href="https://github.com/assnavs/AI_Habit_Assistant" target="_blank" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="font-medium hover:underline">View on GitHub →</a>
+        <div class="clay-card project-card web-project reveal">
+          <h3>Tic-Tac-Toe Web Application</h3>
+          <div class="project-tech">Python Flask</div>
+          <ul>
+            <li>Developed a web-based interactive game application with backend logic and frontend interface</li>
+            <li>Implemented basic AI decision logic for single-player mode</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Research Section -->
-  <section id="research" class="section-neutral py-20">
-    <div class="container mx-auto max-w-6xl px-6">
-      <h2 class="text-4xl font-bold text-center mb-4" style="color: var(--color-primary);">Research & Publications</h2>
-      <p class="text-center mb-12 max-w-3xl mx-auto" style="color: var(--color-text-dark);">
-        Academic research contributions in AI, data mining, and educational technology.
-      </p>
-      <div class="grid md:grid-cols-2 gap-8">
-        <!-- Prompt Engineering Education -->
-        <div class="rounded-xl shadow-lg p-8 hover:shadow-xl transition hover-glow border-l-4" style="background-color: var(--color-light); border-left-color: var(--color-primary);">
-          <div class="mb-4">
-            <span class="text-xs font-semibold uppercase tracking-wide" style="color: var(--color-primary);">Research Paper</span>
-          </div>
-          <h3 class="text-2xl font-semibold mb-3" style="color: var(--color-primary);">Automatic Prompt Engineering for Educational Content Generation</h3>
-          <p class="mb-4 leading-relaxed" style="color: var(--color-text-dark);">
-            A research framework implementing Automatic Prompt Engineering (APE) for AI-based educational content generation, optimizing prompt design through iterative refinement, multi-agent collaboration, and pedagogical evaluation.
-          </p>
-          <div class="mb-4">
-            <p class="text-sm mb-2" style="color: var(--color-text-dark);"><strong>Key Findings:</strong></p>
-            <ul class="text-sm space-y-1 mb-4" style="color: var(--color-text-dark);">
-              <li>• +28% improvement in alignment with learning objectives</li>
-              <li>• -45% reduction in development time</li>
-              <li>• +21% gain in overall content quality</li>
-            </ul>
-          </div>
-          <div class="mb-4">
-            <span class="text-xs font-semibold" style="color: var(--color-text-dark);">Technologies:</span>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="px-3 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Automatic Prompt Engineering</span>
-              <span class="px-3 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Multi-Agent Systems</span>
-              <span class="px-3 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">AI Education</span>
-              <span class="px-3 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">BLEU Scoring</span>
-            </div>
-          </div>
-          <div class="mb-4">
-            <p class="text-sm" style="color: var(--color-text-dark);"><strong>Authors:</strong> Assna V.S. (MCA Student), Arjun K.P. (Assistant Professor)</p>
-            <p class="text-sm" style="color: var(--color-text-dark);"><strong>Institution:</strong> Department of Computer Applications, LEAD College, Palakkad</p>
-          </div>
-          <a href="https://github.com/assnavs/prompt-engineering-education" target="_blank" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="inline-flex items-center font-medium hover:underline">
-            View Research Repository →
-          </a>
-    </div>
+  <!-- ===== Education ===== -->
+  <section class="section" id="education" style="background: rgba(181, 201, 195, 0.15);">
+    <div class="container">
+      <h2 class="section-title reveal">Education</h2>
+      <p class="section-subtitle reveal">Academic journey</p>
 
-        <!-- Sleep Health Analysis -->
-        <div class="rounded-xl shadow-lg p-8 hover:shadow-xl transition hover-glow border-l-4" style="background-color: var(--color-light); border-left-color: var(--color-secondary);">
-          <div class="mb-4">
-            <span class="text-xs font-semibold uppercase tracking-wide" style="color: var(--color-secondary);">Research Paper</span>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content neu-card">
+            <span class="edu-status">Pursuing</span>
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p>LEAD College (Autonomous), Palakkad</p>
+            <p>Kerala, India &middot; Expected 2027</p>
           </div>
-          <h3 class="text-2xl font-semibold mb-3" style="color: var(--color-primary);">Predictive Analysis of Sleep Health and Lifestyle Factors</h3>
-          <p class="mb-4 leading-relaxed" style="color: var(--color-text-dark);">
-            A Python-based data mining framework for predictive analysis of sleep health and lifestyle factors. Utilizes NumPy and pandas for automated classification, correlation analysis, and health risk assessment across behavioral and physiological variables.
-          </p>
-          <div class="mb-4">
-            <p class="text-sm mb-2" style="color: var(--color-text-dark);"><strong>Key Findings:</strong></p>
-            <ul class="text-sm space-y-1 mb-4" style="color: var(--color-text-dark);">
-              <li>• Strong inverse relationship between stress and sleep quality (r = -0.62, p < 0.001)</li>
-              <li>• Positive associations between physical activity and sleep duration</li>
-              <li>• Dataset: 374 participants analyzed</li>
-            </ul>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content neu-card">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>Chinmaya College of Arts, Commerce &amp; Science, Thripunithura</p>
+            <p>Kerala, India &middot; 2025</p>
           </div>
-          <div class="mb-4">
-            <span class="text-xs font-semibold" style="color: var(--color-text-dark);">Technologies:</span>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="px-3 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Python</span>
-              <span class="px-3 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">NumPy</span>
-              <span class="px-3 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">pandas</span>
-              <span class="px-3 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Data Mining</span>
-              <span class="px-3 py-1 rounded text-xs" style="background-color: var(--color-accent); color: var(--color-primary);">Jupyter Notebook</span>
-            </div>
-          </div>
-          <div class="mb-4">
-            <p class="text-sm" style="color: var(--color-text-dark);"><strong>Author:</strong> Assna V.S. (MCA Student)</p>
-            <p class="text-sm" style="color: var(--color-text-dark);"><strong>Institution:</strong> LEAD College, Palakkad, India</p>
-          </div>
-          <a href="https://github.com/assnavs/sleep-health-analysis" target="_blank" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="inline-flex items-center font-medium hover:underline">
-            View Research Repository →
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <p class="section-subtitle reveal">Let's connect and explore opportunities</p>
+
+      <div class="contact-wrapper reveal">
+        <p>I'm open to Data Analyst, Business Data Analyst, and Analytics Associate roles. Feel free to reach out!</p>
+
+        <div class="contact-links">
+          <a href="mailto:assnavs17@gmail.com" class="contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            assnavs17@gmail.com
+          </a>
+          <a href="tel:+918547441782" class="contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            +91 8547441782
           </a>
         </div>
-    </div>
-  </div>
-</section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section-light py-20">
-    <div class="container mx-auto max-w-4xl px-6">
-      <h2 class="text-4xl font-bold text-center mb-12" style="color: var(--color-primary);">Contact Me</h2>
-      <div class="rounded-xl shadow-lg p-8" style="background-color: var(--color-light);">
-        <div class="text-center mb-8">
-          <div class="rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4" style="background-color: var(--color-accent);">
-            <svg class="w-8 h-8" style="color: var(--color-primary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-            </svg>
-          </div>
-          <h3 class="font-semibold mb-2">Email</h3>
-          <a href="mailto:assnavs17@gmail.com" style="color: var(--color-secondary);" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='var(--color-secondary)'" class="hover:underline">assnavs17@gmail.com</a>
-        </div>
-        <div class="flex justify-center gap-4">
-          <a href="https://github.com/assnavs" target="_blank" class="px-6 py-3 rounded-lg transition flex items-center gap-2" style="background-color: var(--color-primary); color: var(--color-text-light);" onmouseover="this.style.backgroundColor='var(--color-secondary)'" onmouseout="this.style.backgroundColor='var(--color-primary)'">
-            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-            </svg>
-            GitHub
+        <div class="social-links">
+          <a href="https://github.com/assnavs" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
           </a>
-          <a href="https://www.linkedin.com/in/assna-vs-2364b8256/" target="_blank" class="px-6 py-3 rounded-lg transition flex items-center gap-2" style="background-color: var(--color-secondary); color: var(--color-text-light);" onmouseover="this.style.backgroundColor='var(--color-primary)'" onmouseout="this.style.backgroundColor='var(--color-secondary)'">
-            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-            </svg>
-            LinkedIn
+          <a href="https://linkedin.com/in/assna-vs-2364b8256" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           </a>
         </div>
       </div>
     </div>
-</section>
+  </section>
 
-  <!-- Footer -->
-  <footer class="py-8 text-center" style="background-color: var(--color-primary); color: var(--color-text-light);">
-    <p class="mb-4">&copy; 2025 Assna VS's Portfolio.</p>
-    <div class="flex justify-center gap-6 mb-4">
-      <a href="mailto:assnavs17@gmail.com" style="color: var(--color-accent);" onmouseover="this.style.color='var(--color-text-light)'" onmouseout="this.style.color='var(--color-accent)'" class="transition">Email: assnavs17@gmail.com</a>
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Assna V S. All rights reserved.</p>
     </div>
-    <div class="flex justify-center gap-4 mt-4">
-      <a href="https://github.com/assnavs" target="_blank" style="color: var(--color-accent);" onmouseover="this.style.color='var(--color-text-light)'" onmouseout="this.style.color='var(--color-accent)'" class="transition">
-        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-          <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-        </svg>
-      </a>
-      <a href="https://www.linkedin.com/in/assna-vs" target="_blank" style="color: var(--color-accent);" onmouseover="this.style.color='var(--color-text-light)'" onmouseout="this.style.color='var(--color-accent)'" class="transition">
-        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-        </svg>
-      </a>
-    </div>
-</footer>
+  </footer>
 
-  <script>
-    // Mobile menu toggle
-    document.getElementById('menu-toggle').addEventListener('click', function() {
-      const menu = document.getElementById('mobile-menu');
-      menu.classList.toggle('hidden');
-    });
-
-    // Smooth scrolling for navigation links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-          });
-          // Close mobile menu if open
-          document.getElementById('mobile-menu').classList.add('hidden');
-        }
-      });
-    });
-  </script>
+  <script src="js/main.js"></script>
 </body>
 </html>
